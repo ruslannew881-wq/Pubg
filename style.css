@@ -1,0 +1,89 @@
+.container1{
+background-image: url("./image\ 5\ \(2\).png");
+height: 100vh;
+background-size: cover;
+
+}
+.container{
+background-color: black;
+height: 60px;
+display: flex;
+justify-content: space-between;
+align-items: center;
+}
+button{
+    width: 150px;
+    height: 60px;
+    background-color: #F1A900;
+    display: flex;
+    justify-content: center;
+    margin-right: 50px;
+    
+}
+h2{
+    color: white;
+    
+}
+.img3{
+    margin-top: 15px;
+    
+}
+.img2{
+    margin-left: 1100px;
+}
+.img1{
+    margin-left: 30px;
+}
+.con{
+    width: 100%;
+    height: 50px;
+    background-color: #222222;
+    color: white;
+    
+}
+    .tar{
+        display: flex;
+    justify-content: center;
+    gap: 100px;
+    }
+.PC{
+width: 235px;
+height: 73px;
+background-color: #F1A900;
+color: black;
+font-size: 40px;
+text-align: center;
+
+}
+.CONSOLE{
+width: 235px;
+height: 73px;
+background-color: black;
+color: white;
+font-size: 40px;
+text-align: center;
+}
+.one{
+    display: flex;
+    justify-content: center;
+    padding-top: 300px;
+}
+.h1{
+    width: 966px;
+    height: 202px;
+    background-color: #F1A90054;
+    font-size: 30px;
+    color: white;
+    text-align: center;
+    margin: auto;  
+}
+.telegram{
+    margin-left: 1200px;
+}
+.inst{
+    margin-right: 100px;
+}
+.pubg{
+
+}
+    
